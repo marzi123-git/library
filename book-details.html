@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book Details — Online eBook Store</title>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    /* Small page-specific helper for layout */
+    .details-wrap { display: grid; gap: 24px; grid-template-columns: 1fr; }
+    @media (min-width: 900px) {
+      .details-wrap { grid-template-columns: 340px 1fr; align-items: start; }
+    }
+    .details-card, .reviews-card {
+      background: #fff; padding: 20px; border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .price { font-size: 20px; font-weight: 700; margin: 10px 0; color: #2e7d32; }
+    .meta p { margin: 6px 0; color: #555; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Online eBook Store</h1>
+    <a class="cart-icon" href="cart.html" aria-label="Go to cart">🛒 Cart</a>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="books.html">Books</a>
+    <a href="login.html">Login</a>
+  </nav>
+
+  <main class="container">
+    <h2>Book Title (Sample)</h2>
+
+    <section class="details-wrap">
+      <div class="details-card">
+        <img src="https://via.placeholder.com/340x460?text=Book+Cover" alt="Selected Book Cover" style="width:100%; height:auto; border-radius:6<p><strong>Author:</strong> Author Name</p>
+          <p><strong>ISBN:</strong> 978-1-23456-789-0</p>
+          <p><strong>Category:</strong> Technology</p>
+          <p><strong>Stock:</strong> In Stock</p>
+        </div>
+
+        <p class="price">$12.99</p>
+
+        <p><strong>Description:</strong> This is a sample description of the selected book. It introduces the topic, audience, and key value the reader will get from this eBook.</p>
+
+        <button type="button">Add to Cart</button>
+      </div>
+    </section>
+
+    <section class="reviews-card" style="margin-top:24px;">
+      <h3>Reviews</h3>
+      <p>No reviews yet.</p>
+      <!-- Later: show a list of reviews here -->
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Online eBook Store</p>
+  </footer>
+</body>
+</html>

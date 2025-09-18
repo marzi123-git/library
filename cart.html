@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Cart — Online eBook Store</title>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    .cart-table { width: 100%; border-collapse: collapse; background:#fff; border-radius:8px; overflow:hidden; box-shadow:0 2px 6px rgba(0,0,0,0.1);}
+    .cart-table th, .cart-table td { padding: 12px; border-bottom: 1px solid #eee; text-align: left;}
+    .cart-actions { margin-top: 16px; display:flex; justify-content:flex-end; gap:12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Online eBook Store</h1>
+    <a class="cart-icon" href="cart.html" aria-label="Go to cart">🛒 Cart</a>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="books.html">Books</a>
+    <a href="login.html">Login</a>
+  </nav>
+
+  <main class="container">
+    <h2>Your Cart</h2>
+
+    <table class="cart-table">
+      <thead>
+        <tr>
+          <th>Book</th>
+          <th>Unit Price</th>
+          <th>Qty</th>
+          <th>Subtotal</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Sample Book A</td>
+          <td>$9.99</td>
+          <td>1</td>
+          <td>$9.99</td>
+        </tr>
+        <tr>
+          <td>Sample Book B</td>
+          <td>$11.49</td>
+          <td>2</td>
+          <td>$22.98</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="cart-actions">
+      <strong style="align-self:center;">Total: $32.97</strong>
+      <a href="checkout.html"><button type="button">Proceed to Checkout</button></a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Online eBook Store</p>
+  </footer>
+</body>
+</html>
